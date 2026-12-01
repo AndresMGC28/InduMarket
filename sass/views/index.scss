@@ -1,0 +1,20 @@
+@use '../utilities/variables' as *;
+.hero { display: grid; grid-template-columns: 1.3fr 1fr; gap: 2rem; align-items: center; background: linear-gradient(120deg, $blue, $navy); color: $white; border-radius: 28px; padding: 3rem; margin-bottom: 1.5rem;
+  h1 { font-size: 2.6rem; line-height: 1.1; } p { margin: .8rem 0 1.5rem; color: $vanilla; max-width: 46ch; } .pill { background: $orange; color: $white; }
+  .btn:not(.ghost) { background: $orange; &:hover { background: $orange-dark; } } .btn.ghost { color: $white; border-color: $vanilla; &:hover { background: $vanilla; color: $black; } } }
+.hero-art { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; span { background: $vanilla; border-radius: 24px; font-size: 3.2rem; display: grid; place-items: center; aspect-ratio: 1; &:nth-child(2) { background: $orange; } &:nth-child(3) { background: $blue-mid; } } }
+.cats { display: flex; gap: 1.2rem; overflow-x: auto; padding: .6rem 0; .cat { display: flex; flex-direction: column; align-items: center; gap: .4rem; font-size: .82rem; font-weight: 600; min-width: 84px; i { font-style: normal; font-size: 1.8rem; width: 68px; height: 68px; border-radius: 50%; background: $white; display: grid; place-items: center; box-shadow: $shadow; transition: .2s; } &:hover i { background: $white; box-shadow: 0 0 0 3px $blue; transform: translateY(-3px); } } }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(235px, 1fr)); gap: 1.1rem; }
+.card { background: $white; border-radius: $radius; overflow: hidden; box-shadow: $shadow; transition: .2s; &:hover { transform: translateY(-4px); }
+  .thumb { position: relative; display: block; aspect-ratio: 4/3; background: $vanilla; img { width: 100%; height: 100%; object-fit: cover; } }
+  .ph { width: 100%; height: 100%; display: grid; place-items: center; font-size: 3.5rem; }
+  .badge { position: absolute; top: .6rem; left: .6rem; background: $orange; color: $white; font-size: .7rem; font-weight: 700; padding: .2rem .6rem; border-radius: 999px; }
+  .body { padding: .9rem; display: flex; flex-direction: column; gap: .15rem; } h3 { font-size: 1rem; }
+  .seller { color: $blue; font-size: .82rem; font-weight: 600; &:hover { text-decoration: underline; } }
+  .row { display: flex; justify-content: space-between; align-items: center; margin-top: .5rem; } .price { font-size: 1.15rem; color: $blue-dark; }
+  .round { width: 40px; height: 40px; border-radius: 50%; border: 0; background: $blue; color: $white; cursor: pointer; display: grid; place-items: center; transition: .2s; &:hover { background: $orange; } } }
+.promos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 2rem 0;
+  .promo { border-radius: $radius; padding: 1.6rem; color: $white; display: flex; flex-direction: column; gap: .4rem; min-height: 150px; transition: .2s; &:hover { transform: translateY(-3px); } span { margin-top: auto; font-weight: 700; }
+    &.o { background: $orange; } &.b { background: $blue; } &.k { background: $navy; } } }
+.features { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; background: $white; border-radius: $radius; padding: 1.4rem; box-shadow: $shadow; font-size: 1.6rem; div { display: flex; flex-direction: column; } b { font-size: .95rem; } small { color: $muted; font-size: .8rem; } }
+@media (max-width: 860px) { .hero, .promos, .features { grid-template-columns: 1fr; } .hero { padding: 1.6rem; } .hero h1 { font-size: 1.8rem; } }

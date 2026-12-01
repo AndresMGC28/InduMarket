@@ -1,0 +1,12 @@
+@use '../utilities/variables' as *;
+.topbar { background: $navy; color: $blue-soft; font-size: .78rem; padding: .45rem 0; .wrap { display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; } }
+.header { background: $white; position: sticky; top: 0; z-index: 30; box-shadow: 0 1px 0 $line; .top { display: flex; align-items: center; gap: 1.5rem; padding: .85rem 0; } }
+.logo { font-size: 1.7rem; font-weight: 800; letter-spacing: -1px; color: $blue-dark; span { color: $orange; } }
+.search { flex: 1; display: flex; background: $vanilla-soft; border: 1px solid $line; border-radius: 999px; overflow: hidden;
+  input { flex: 1; border: 0; background: transparent; padding: .75rem 1.2rem; font: inherit; outline: 0; min-width: 0; }
+  button { border: 0; background: $blue; color: $white; padding: 0 1.3rem; cursor: pointer; &:hover { background: $blue-dark; } } }
+.actions { display: flex; align-items: center; gap: 1.2rem; }
+.act { position: relative; display: flex; flex-direction: column; align-items: center; font-size: .72rem; gap: 2px; cursor: pointer; &:hover { color: $blue; } }
+.ic { width: 22px; height: 22px; }
+.bd { position: absolute; top: -7px; right: -9px; background: $orange; color: $white; font-size: .66rem; min-width: 18px; height: 18px; border-radius: 9px; display: grid; place-items: center; padding: 0 4px; &[hidden] { display: none; } }
+@media (max-width: 760px) { .header .top { flex-wrap: wrap; } .search { order: 3; flex-basis: 100%; } .act span { display: none; } }

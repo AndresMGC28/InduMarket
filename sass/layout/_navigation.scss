@@ -1,0 +1,5 @@
+@use '../utilities/variables' as *;
+.subnav { background: $blue; color: $vanilla; .wrap { display: flex; gap: 1.4rem; overflow-x: auto; white-space: nowrap; } a { color: $vanilla; padding: .65rem 0; font-size: .88rem; font-weight: 500; border-bottom: 2px solid transparent; &:hover { color: $white; border-color: $orange; } } }
+.menu { position: relative; summary { list-style: none; &::-webkit-details-marker { display: none; } }
+  .drop { position: absolute; right: 0; top: 140%; background: $white; border-radius: 12px; box-shadow: $shadow; min-width: 220px; padding: .4rem; display: flex; flex-direction: column; border: 1px solid $line;
+    a { padding: .6rem .8rem; border-radius: 8px; font-size: .9rem; &:hover { background: $blue-soft; } } } }

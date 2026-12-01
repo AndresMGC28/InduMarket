@@ -1,0 +1,8 @@
+@use '../utilities/variables' as *;
+.footer { background: $navy; color: $vanilla; padding: 2.5rem 0 1rem; .cols { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 2rem; }
+  h4 { margin-bottom: .6rem; color: $orange; } a, p { display: block; font-size: .9rem; margin: .3rem 0; color: #cfc8b4; } a:hover { color: $orange; }
+  .logo { color: $white; } .copy { border-top: 1px solid rgba(255,255,255,.12); margin-top: 1.5rem; padding-top: 1rem; text-align: center; font-size: .8rem; } }
+.toast { position: fixed; right: 1.2rem; bottom: 1.2rem; background: $navy; color: $white; border-left: 5px solid $orange; border-radius: 12px; padding: .9rem 1.2rem; z-index: 50; box-shadow: $shadow; display: flex; gap: 1rem; align-items: center; animation: pop .3s; &[hidden] { display: none; }
+  button { background: none; border: 0; color: $vanilla; font-size: 1.3rem; cursor: pointer; } }
+@keyframes pop { from { transform: translateY(20px); opacity: 0; } }
+@media (max-width: 760px) { .footer .cols { grid-template-columns: 1fr 1fr; } }

@@ -1,0 +1,32 @@
+@use '../utilities/variables' as *;
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Inter', 'Segoe UI', system-ui, Arial, sans-serif; background: $blue-soft; color: $navy; min-height: 100vh; display: flex; flex-direction: column; line-height: 1.45; }
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+h1 { font-size: 2rem; letter-spacing: -.5px; margin: .6rem 0; }
+h2 { font-size: 1.4rem; letter-spacing: -.3px; }
+.muted { color: $muted; font-size: .88rem; }
+.error, .ok, .warn { padding: .7rem 1rem; border-radius: 10px; margin: .5rem 0; font-size: .92rem; }
+.error { background: #fde8e6; color: $error; }
+.ok { background: #e3f4e8; color: $ok; }
+.warn { background: #fff1e6; color: $orange-dark; }
+.btn { display: inline-flex; align-items: center; gap: .4rem; justify-content: center; background: $blue; color: $white; border: 0; padding: .7rem 1.3rem; border-radius: 999px; cursor: pointer; font: inherit; font-weight: 600; transition: .2s;
+  &:hover { background: $blue-dark; transform: translateY(-1px); }
+  &.sm { padding: .4rem .9rem; font-size: .85rem; }
+  &.full { width: 100%; padding: .9rem; }
+  &.ghost { background: transparent; color: $blue; border: 2px solid $blue; &:hover { background: $blue; color: $white; } }
+  &.o { background: $orange; &:hover { background: $orange-dark; } }
+  &.danger { background: $black; &:hover { background: $error; } } }
+.form { background: $white; padding: 1.6rem; border-radius: $radius; box-shadow: $shadow; max-width: 480px; margin: 1.2rem auto; display: flex; flex-direction: column; gap: .9rem;
+  &.wide { max-width: 720px; }
+  label { display: flex; flex-direction: column; gap: .3rem; font-size: .88rem; font-weight: 600; }
+  input, select, textarea { padding: .65rem .8rem; border: 1px solid $line; border-radius: 10px; font: inherit; background: $vanilla-soft; &:focus { outline: 2px solid $blue; background: $white; } } }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: start; }
+.tbl { width: 100%; background: $white; border-radius: $radius; border-collapse: collapse; overflow: hidden; box-shadow: $shadow;
+  th { text-align: left; background: $blue; color: $white; padding: .7rem; font-size: .85rem; }
+  td { padding: .7rem; border-top: 1px solid $line; vertical-align: middle; }
+  .acc { display: flex; gap: .4rem; } }
+.pill { display: inline-block; background: #d6e4ef; color: $blue-dark; padding: .2rem .7rem; border-radius: 999px; font-size: .78rem; font-weight: 600;
+  &.k { background: $navy; color: $white; } &.b { background: $blue; color: $white; }
+  &.st-Disponible { background: #e3f4e8; color: $ok; } &.st-Reservado { background: #fff1e6; color: $orange-dark; } &.st-Vendido { background: $black; color: $white; } }
+@media (max-width: 760px) { .two { grid-template-columns: 1fr; } }
